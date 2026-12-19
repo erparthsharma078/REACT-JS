@@ -1,18 +1,17 @@
 import { useState, useEffect } from "react";
 const App=()=>{
-  const [count, setCount] = useState(0);
-  useEffect(()=>{
+const [count, setCount] = useState(0);
+useEffect(()=>{
     setTimeout(()=>{
-      setCount(count+1)
+        setCount(count+1)
     }, 5000);
-  
-  }, [])
 
-  return(
+}, [])
+
+return(
     <>
-      <h1>my Count : {count}</h1>
+        <h1>my Count : {count}</h1>
     </>
   )
-  
 }
 export default App;

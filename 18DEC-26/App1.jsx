@@ -1,16 +1,15 @@
 import { useState, useEffect } from "react";
 const App=()=>{
-    const [count, setCount] = useState(0);
-    const [multi, setMulti]= useState(0);
-    useEffect(()=>{
-        setMulti(count*2)
-    }, [count])
+const [count, setCount] = useState(0);
+useEffect(()=>{
+  setTimeout(()=>{
+    setCount(count+1)
+  }, 5000);
+})
 return(
-    <>
-        <h1>my  Count : {count}</h1>
-        <h2> My Multiplication : {multi}</h2>
-        <button onClick={()=>{setCount(count+1)}}>Click here!</button>
-    </>
-    )
+  <>
+    <h1>my Count : {count}</h1>
+  </>
+)
 }
 export default App;
