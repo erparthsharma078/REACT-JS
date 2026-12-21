@@ -1,12 +1,12 @@
 const App = () => {
-  const display = (nm, e) => {
-    console.log("Hi i am " + nm + " from Bhopal" + " Event : " + e.type);
+  const display = (e) => {
+    alert(`Hello - ${e.type}`);
   };
 
   return (
     <>
       <h1>Welcome !!!</h1>
-      <button onClick={(e) => { display("Nida", e); }}>Click here!</button>
+      <button onClick={display}>Click here!</button>
     </>
   );
 };

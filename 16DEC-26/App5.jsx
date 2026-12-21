@@ -1,12 +1,16 @@
 const App = () => {
   const display = (e) => {
-    alert(`Hello - ${e.type}`);
+    const nm = e.target.name;
+    const val = e.target.value;
+    console.log("Name : " + nm + " Value : " + val);
   };
 
   return (
     <>
       <h1>Welcome !!!</h1>
-      <button onClick={display}>Click here!</button>
+      <button name="mybtn1" value="btnval1" onClick={display}>
+        Click here!
+      </button>
     </>
   );
 };

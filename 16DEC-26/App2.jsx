@@ -1,14 +1,12 @@
-const App = () => {
-  const display = () => {
-    alert("Welcome to My Event!");
-  };
-
-  return (
+const App =()=>{
+  const myName=(fnm)=>{
+    alert(`Hi i am ${fnm} from Bhopal`)
+  }
+  return(
     <>
       <h1>Welcome !!!</h1>
-      <button onClick={display}>Click here!</button>
+      <button onClick={ ()=>{myName("Nida")} }>Click here!</button>
     </>
-  );
-};
-
+  )
+}
 export default App;
