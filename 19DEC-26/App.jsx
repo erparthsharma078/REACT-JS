@@ -3,7 +3,7 @@ import axios from "axios";
 const App = () => {
   const [mydata, setMydata] = useState([]);
   const laodData = async () => {
-    const response = await axios.get("https://jsonplaceholder.typicode.com/posts");
+    const response = await axios.get("http://127.0.0.1:8000/getdata");
     // console.log(response.data);
     setMydata(response.data)
   }
@@ -14,10 +14,12 @@ const App = () => {
     return (
       <>
         <tr>
-          <td>{index.userId}</td>
           <td>{index.id}</td>
-          <td>{index.title}</td>
-          <td>{index.body}</td>
+          <td>{index.name}</td>
+          <td>{index.email}</td>
+          <td>{index.city}</td>
+          <td>{index.mobno}</td>
+          <td>{index.contact}</td>
         </tr>
       </>
     )
@@ -28,10 +30,12 @@ const App = () => {
       <hr size="4" color="red" />
       <table align="center" width="900" bgcolor="pink">
         <tr bgcolor="orange">
-          <th>User ID</th>
-          <th>ID </th>
-          <th> Title</th>
-          <th>Body</th>
+          <th>id</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>City</th>
+          <th>Mobile No</th>
+          <th>Contact</th>
         </tr>
         {ans}
       </table>
