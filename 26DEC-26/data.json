@@ -1,0 +1,25 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "rollno": 121,
+      "name": "raju",
+      "city": "bhopal",
+      "fees": 45600
+    },
+    {
+      "id": "2",
+      "rollno": 122,
+      "name": "sanju",
+      "city": "indore",
+      "fees": 35000
+    },
+    {
+      "id": "3",
+      "rollno": 123,
+      "name": "manju",
+      "city": "jabalpur",
+      "fees": 67800
+    }
+  ]
+}
