@@ -1,0 +1,41 @@
+{
+  "employee": [
+    {
+      "id": "1",
+      "name": "ravi",
+      "city": "bhopal",
+      "salary": 34500
+    },
+    {
+      "id": "2",
+      "name": "manju",
+      "city": "indore",
+      "salary": 56700
+    },
+    {
+      "name": "Parth Sharma",
+      "city": "PrayagRaj",
+      "salary": "45000",
+      "id": "sGLcohdYGfs"
+    },
+    {
+      "name": "Aman Patel",
+      "city": "Rewa",
+      "salary": "56700",
+      "id": "VA-0wdttBI4"
+    },
+    {
+      "name": "Ankita bachraj",
+      "city": "Khategaon",
+      "salary": "45000",
+      "id": "nMFuu46B5Dg"
+    },
+    {
+      "name": "Nida Pathan",
+      "city": "Nagpur",
+      "salary": "45000",
+      "id": "ixrXUFOkgSg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
