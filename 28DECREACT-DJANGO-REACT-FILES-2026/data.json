@@ -1,0 +1,47 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "rollno": 121,
+      "name": "raju",
+      "city": "bhopal",
+      "fees": 45600
+    },
+    {
+      "id": "2",
+      "rollno": 122,
+      "name": "sanju",
+      "city": "indore",
+      "fees": 35000
+    },
+    {
+      "id": "3",
+      "rollno": 123,
+      "name": "manju",
+      "city": "jabalpur",
+      "fees": 67800
+    },
+    {
+      "rollno": "100",
+      "name": "PARTH SHARMA",
+      "city": "BHOPAL",
+      "fees": "40000",
+      "id": "tlp2jwQyfQI"
+    },
+    {
+      "rollno": "120",
+      "name": "aman patel",
+      "city": "bhopal",
+      "fees": "40000",
+      "id": "66B7zY3Uemc"
+    },
+    {
+      "rollno": "124",
+      "name": "neeraj patel",
+      "city": "bhopal",
+      "fees": "40000",
+      "id": "kKfvU-Jk-wc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
